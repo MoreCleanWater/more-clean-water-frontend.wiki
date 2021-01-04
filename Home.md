@@ -1,6 +1,6 @@
 Welcome to the more-clean-water-frontend wiki!
 
-## What is a user? 
+## Who is a user? 
 MoreCleanWater application can be accessed by the following type of users. Their roles and responsibilites are mentioned below.  
 
 **1. Organisation/admin users** - An organisation or government body wants to educate people on water hygiene   
