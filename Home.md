@@ -25,7 +25,7 @@ water from safe locations
 
 # References:
 
-## What is Water Sanitation?
+## What is water sanitation?
 
     Water sanitation is the process of cleaning water to make it safe for drinking, bathing, cooking, and other uses.
     Common methods of treating water include flocculation, filtration, adsorption, ion exchange, and disinfection.
