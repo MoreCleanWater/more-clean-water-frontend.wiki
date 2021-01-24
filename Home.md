@@ -6,20 +6,23 @@ MoreCleanWater application can be accessed by the following type of users. Their
 **1. Organisation/admin users** - An organisation or government body wants to educate people on water hygiene   
    
       * have access to add/update/delete features throughout the application
-      * can create other users with admin privileges
+      * can view list of regional users
+      * can manage water stations
+      * can manage content upload under awareness module
       * can broadcast information, setup meeting and events
 
 **2. Regional user** - A person that will be understanding how to get water or looking to consume
 water from safe locations  
 
-     * have access to add water sanitation stations
-     * can create other regional users
+     * have access to view available water sanitation stations
+     * get alerts/notifications on new events, updates to application features
      * view water sampling stations
-     * 
+     * can setup a user profile and manage the same 
 
-**3. Public** - Anyone who can access certain features of the application without signing up
+**3. Investors** - Anyone who can access certain features of the application without signing up
 
      * Can view information on safe water, sanitation and hygiene
+     * View reports and analysis
 
 
 
